@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Legislação PPCI RS</title>
+<meta name="description" content="Legislação de segurança, prevenção e proteção contra incêndio do CBMRS, sempre atualizada.">
+<meta name="theme-color" content="#b71c1c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="topo">
+    <img src="icon.svg" alt="" class="logo">
+    <div>
+      <h1>Legislação PPCI RS</h1>
+      <p id="sub">Carregando…</p>
+    </div>
+    <button id="instalar" hidden>Instalar app</button>
+  </div>
+  <input id="busca" type="search" placeholder="Buscar: RT 11, saídas de emergência, IN 067, GLP…" autocomplete="off">
+  <nav id="filtros"></nav>
+</header>
+
+<main>
+  <div id="barra">
+    <span id="contagem"></span>
+    <label>Ordenar
+      <select id="ordem">
+        <option value="tipo">por tipo e número</option>
+        <option value="recentes">mais recentes</option>
+        <option value="az">A–Z</option>
+      </select>
+    </label>
+    <label class="chk"><input type="checkbox" id="favs"> só favoritos</label>
+  </div>
+  <ul id="lista"></ul>
+  <p id="vazio" hidden>Nenhum documento encontrado.</p>
+</main>
+
+<footer>
+  Fonte: <a href="https://www.bombeiros.rs.gov.br" target="_blank" rel="noopener">Corpo de Bombeiros Militar do RS</a>.
+  Os documentos abrem direto no site oficial. Confira sempre a versão vigente.<br>
+  Desenvolvido por <b>Cristian Schmitt</b> · Projetista
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

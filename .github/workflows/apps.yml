@@ -1,0 +1,80 @@
+name: Gerar apps (Android e Windows)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "docs/*.html"
+      - "docs/*.js"
+      - "docs/*.css"
+      - "desktop/**"
+      - "mobile/**"
+      - ".github/workflows/apps.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Montar app de computador
+        shell: bash
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+        run: |
+          cp -r docs desktop/web
+          cd desktop
+          npm install
+          npm run dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: desktop/dist/*.exe
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - name: Montar app Android
+        run: |
+          cp -r docs mobile/www
+          cd mobile
+          npm install
+          npx cap add android
+          mkdir -p assets && cp icon-1024.png assets/icon-only.png && cp icon-1024.png assets/icon-foreground.png
+          npx @capacitor/assets generate --android --iconBackgroundColor "#b71c1c" --splashBackgroundColor "#b71c1c" || echo "icone padrao"
+          npx cap sync android
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk ../Legislacao-PPCI-RS.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: mobile/Legislacao-PPCI-RS.apk
+
+  publicar:
+    needs: [windows, android]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: arquivos, merge-multiple: true }
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Legislação PPCI RS 1.0.${{ github.run_number }}
+          make_latest: true
+          body: |
+            **Android:** baixe `Legislacao-PPCI-RS.apk` no celular e abra para instalar (permita "instalar apps desconhecidos" quando o Android pedir).
+            **Windows:** `Legislacao-PPCI-RS-Instalador.exe` instala com atalho; `Legislacao-PPCI-RS-Portatil.exe` roda sem instalar.
+            A lista de documentos se atualiza sozinha ao abrir o app (precisa de internet; sem internet mostra a última lista).
+          files: arquivos/*

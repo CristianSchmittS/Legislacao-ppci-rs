@@ -1,0 +1,30 @@
+{
+  "name": "legislacao-ppci-rs",
+  "productName": "Legislacao PPCI RS",
+  "version": "1.0.0",
+  "description": "Legislação de segurança contra incêndio do CBMRS",
+  "author": "Cristian Schmitt",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "br.com.engfor.legislacaoppci",
+    "productName": "Legislacao PPCI RS",
+    "files": ["main.js", "preload.js", "web/**/*"],
+    "directories": { "output": "dist" },
+    "win": { "target": ["nsis", "portable"], "icon": "icon.png" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Legislação PPCI RS",
+      "artifactName": "Legislacao-PPCI-RS-Instalador.${ext}"
+    },
+    "portable": { "artifactName": "Legislacao-PPCI-RS-Portatil.${ext}" }
+  }
+}
