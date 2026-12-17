@@ -37,6 +37,7 @@
       </select>
     </label>
     <label class="chk"><input type="checkbox" id="favs"> só favoritos</label>
+    <button id="btnOffline" hidden>⬇ Offline</button>
   </div>
   <ul id="lista"></ul>
   <p id="vazio" hidden>Nenhum documento encontrado.</p>
@@ -47,6 +48,18 @@
   Os documentos abrem direto no site oficial. Confira sempre a versão vigente.<br>
   Desenvolvido por <b>Cristian Schmitt</b> · Projetista
 </footer>
+<dialog id="painel">
+  <h2>Usar sem internet</h2>
+  <p>Baixe os PDFs para o aparelho e abra mesmo sem sinal. Os documentos salvos mostram <span class="off">✓ offline</span>.</p>
+  <div class="prog"><div id="offBarra"></div></div>
+  <p id="offStatus"></p>
+  <button id="offBaixar" class="prim">⬇ Baixar todos agora</button>
+  <label class="chk"><input type="checkbox" id="offAuto"> Baixar sozinho os documentos novos quando tiver internet</label>
+  <p class="dica">Dica: use Wi-Fi na primeira vez, são todos os documentos.</p>
+  <div class="acoes"><button id="offApagar">Apagar arquivos salvos</button><button id="offFechar">Fechar</button></div>
+</dialog>
+<div id="toast" hidden></div>
+<script src="offline.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

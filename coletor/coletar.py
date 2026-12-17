@@ -206,7 +206,12 @@ def main():
     ap = argparse.ArgumentParser(description="Coleta a legislação de prevenção contra incêndio do CBMRS")
     ap.add_argument("--baixar", metavar="PASTA", help="também baixa os PDFs para esta pasta")
     ap.add_argument("--saida", default=SAIDA_JSON, help="arquivo JSON de saída")
+    ap.add_argument("--espelho", metavar="PASTA", help="copia os PDFs (todos numa pasta) para o espelho do app offline")
     a = ap.parse_args()
+
+    if a.espelho:      # só espelha a partir do JSON já gerado
+        espelhar(a.saida, a.espelho)
+        return
 
     pdfs, n_paginas = rastrear()
     print(f"\n{len(pdfs)} documentos encontrados em {n_paginas} páginas.")
@@ -273,6 +278,32 @@ def main():
                 time.sleep(PAUSA)
             except Exception as e:
                 print("  ! erro:", d["url"], e)
+
+
+def espelhar(json_path, pasta):
+    with open(json_path, encoding="utf-8") as f:
+        docs = json.load(f)["documentos"]
+    os.makedirs(pasta, exist_ok=True)
+    novos = erros = 0
+    for d in docs:
+        destino = os.path.join(pasta, d["arquivo"])
+        if os.path.exists(destino) and os.path.getsize(destino) > 0:
+            continue
+        try:
+            dados, _, _ = baixar(d["url"])
+            if not dados.startswith(b"%PDF"):
+                raise ValueError("não é PDF")
+            if len(dados) > 95 * 1024 * 1024:
+                raise ValueError("arquivo grande demais para o GitHub")
+            with open(destino, "wb") as f:
+                f.write(dados)
+            novos += 1
+            time.sleep(PAUSA)
+        except Exception as e:
+            erros += 1
+            print("  ! erro:", d["url"], e)
+    total = sum(os.path.getsize(os.path.join(pasta, x)) for x in os.listdir(pasta) if x.endswith(".pdf"))
+    print(f"Espelho: {novos} novos, {erros} erros, {total/1e6:.0f} MB no total.")
 
 
 if __name__ == "__main__":

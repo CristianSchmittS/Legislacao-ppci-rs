@@ -67,11 +67,12 @@ function render() {
     li.style.setProperty("--c", CORES[d.tipo] || "#999");
     const novo = d.encontrado_em >= limiteNovo && d.encontrado_em > (window.__primeira || "");
     li.innerHTML = `
-      <a class="doc" href="${d.url}" target="_blank" rel="noopener">
+      <a class="doc" href="${d.url}" target="_blank" rel="noopener" data-arq="${d.arquivo}">
         <div class="t">${realce(d.titulo, termos)}</div>
         <div class="meta"><span class="tag">${d.tipo}</span>
           ${d.publicado ? `<span>publicado ${mesAno(d.publicado)}</span>` : ""}
-          ${novo ? `<span class="novo">NOVO</span>` : ""}<span>PDF ↗</span></div>
+          ${novo ? `<span class="novo">NOVO</span>` : ""}
+          ${Offline.tem(d.arquivo) ? `<span class="off">✓ offline</span>` : `<span>PDF ↗</span>`}</div>
       </a>
       <button class="estrela ${favs.has(d.url) ? "on" : ""}" title="Favorito">★</button>`;
     li.querySelector(".estrela").onclick = e => {
@@ -99,7 +100,7 @@ function filtros() {
 }
 
 // lista sempre atualizada (o GitHub atualiza todo dia); se estiver sem internet usa a última guardada
-const REMOTO = "https://raw.githubusercontent.com/CristianSchmittS/legislacao-ppci-rs/main/docs/legislacao.json";
+const REMOTO = "https://raw.githubusercontent.com/CristianSchmittS/Legislacao-ppci-rs/main/docs/legislacao.json";
 
 async function buscar(url, ms) {
   const c = new AbortController(); const t = setTimeout(() => c.abort(), ms);
@@ -120,20 +121,73 @@ async function carregar() {
   } else {
     $("#sub").textContent = "Não foi possível carregar a lista (sem internet?)";
   }
-  filtros(); render();
+  await Offline.conferir();
+  filtros(); render(); painelOffline();
 }
 
-// abrir PDF: no app de celular/PC abre no navegador do aparelho
-document.addEventListener("click", e => {
-  const a = e.target.closest("a[target=_blank]");
-  if (!a) return;
+// abrir PDF: se estiver salvo no aparelho abre offline; senão abre do site (precisa de internet)
+function aviso(txt) {
+  const t = $("#toast"); t.textContent = txt; t.hidden = false;
+  clearTimeout(aviso.t); aviso.t = setTimeout(() => t.hidden = true, 3500);
+}
+function abrirOnline(url) {
   if (window.Capacitor) {
-    e.preventDefault();
     const B = window.Capacitor.Plugins && window.Capacitor.Plugins.Browser;
-    if (B) B.open({ url: a.href }).catch(() => { location.href = a.href; }); else location.href = a.href;
-  }
-  else if (window.appPC?.abrir) { e.preventDefault(); window.appPC.abrir(a.href); }
+    if (B) B.open({ url }).catch(() => { location.href = url; }); else location.href = url;
+  } else if (window.appPC?.abrir) window.appPC.abrir(url);
+  else window.open(url, "_blank", "noopener");
+}
+document.addEventListener("click", async e => {
+  const a = e.target.closest("a.doc");
+  if (!a) return;
+  e.preventDefault();
+  const d = docs.find(x => x.arquivo === a.dataset.arq);
+  if (d && Offline.tem(d.arquivo) && await Offline.abrir(d)) return;
+  if (!navigator.onLine) { aviso("Sem internet — este documento ainda não foi baixado para uso offline."); return; }
+  abrirOnline(a.href);
 });
+
+// ---------- painel offline ----------
+let baixando = false;
+function atualizarPainel(msg) {
+  const tot = docs.length, ok = docs.filter(d => Offline.tem(d.arquivo)).length;
+  $("#offStatus").textContent = msg || `${ok} de ${tot} documentos salvos no aparelho`;
+  $("#offBarra").style.width = tot ? `${Math.round(ok / tot * 100)}%` : "0";
+  $("#btnOffline").textContent = ok >= tot && tot ? "✓ Offline" : `⬇ Offline (${ok}/${tot})`;
+}
+async function baixarTodos(silencioso) {
+  if (baixando || !navigator.onLine || !Offline.modo) return;
+  baixando = true; $("#offBaixar").disabled = true;
+  const falta = docs.filter(d => !Offline.tem(d.arquivo));
+  let feitos = 0, erros = 0;
+  const fila = falta.slice();
+  async function trabalhador() {
+    while (fila.length) {
+      const d = fila.shift();
+      if (!(await Offline.baixarUm(d))) erros++;
+      feitos++;
+      atualizarPainel(`Baixando ${feitos} de ${falta.length}…`);
+    }
+  }
+  await Promise.all([trabalhador(), trabalhador(), trabalhador()]);
+  baixando = false; $("#offBaixar").disabled = false;
+  atualizarPainel(); render();
+  if (!silencioso || falta.length) aviso(erros ? `Pronto, mas ${erros} não baixaram (tente de novo).` : falta.length ? `${falta.length} documentos salvos para uso offline.` : "Tudo já estava salvo.");
+}
+function painelOffline() {
+  if (!Offline.modo) { $("#btnOffline").hidden = true; return; }
+  $("#btnOffline").hidden = false;
+  $("#btnOffline").onclick = () => { atualizarPainel(); $("#painel").showModal(); };
+  $("#offFechar").onclick = () => $("#painel").close();
+  $("#offBaixar").onclick = () => baixarTodos(false);
+  $("#offApagar").onclick = async () => { if (confirm("Apagar os PDFs salvos no aparelho?")) { await Offline.apagar(); atualizarPainel(); render(); } };
+  const auto = $("#offAuto");
+  auto.checked = localStorage.getItem("autoOffline") === "1";
+  auto.onchange = () => { try { localStorage.setItem("autoOffline", auto.checked ? "1" : "0"); } catch (e) {} if (auto.checked) baixarTodos(true); };
+  atualizarPainel();
+  if (auto.checked && navigator.onLine) baixarTodos(true);
+}
+addEventListener("online", () => { if (localStorage.getItem("autoOffline") === "1") baixarTodos(true); });
 
 $("#busca").addEventListener("input", render);
 $("#ordem").addEventListener("change", render);
