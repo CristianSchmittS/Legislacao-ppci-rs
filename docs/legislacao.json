@@ -1,73 +1,577 @@
 {
  "atualizado_em": "2026-12-17",
  "fonte": "https://www.bombeiros.rs.gov.br",
- "total": 14,
+ "total": 167,
  "documentos": [
   {
-   "titulo": "Lei Complementar nº 14.376, de 26 de dezembro de 2013",
+   "titulo": "Lei Federal nº 13.425, de 30 de março de 2017",
    "tipo": "Leis",
-   "numero": 14,
-   "publicado": "2022-12",
-   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/30115130-lec-n-14-376.pdf",
-   "arquivo": "30115130-lec-n-14-376.pdf",
+   "numero": 13,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/06103052-l13425.pdf",
+   "arquivo": "06103052-l13425.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Lei Complementar nº 14.924/2016",
+   "titulo": "Manobras de desengasgo- Lei Estadual N16.540 (.pdf 1.013,60 KBytes)",
    "tipo": "Leis",
-   "numero": 14,
-   "publicado": "2017-03",
-   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201703/28171517-14-924.pdf",
-   "arquivo": "28171517-14-924.pdf",
+   "numero": 16,
+   "publicado": "2026-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202608/27132753-card-informativo-pronto.pdf",
+   "arquivo": "27132753-card-informativo-pronto.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Decreto Estadual nº 51.803/2014 (atualizado até o Decreto nº 58.700/2026)",
+   "titulo": "Lei da Organização Básica do CBMRS",
+   "tipo": "Leis",
+   "numero": 999,
+   "publicado": "2026-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202603/31161445-lec-n-14-920.pdf",
+   "arquivo": "31161445-lec-n-14-920.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Lei de Fixação de Efetivo do CBMRS",
+   "tipo": "Leis",
+   "numero": 999,
+   "publicado": "2026-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202603/31161151-lec-n-15-009.pdf",
+   "arquivo": "31161151-lec-n-15-009.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Lei 14.920/16",
+   "tipo": "Leis",
+   "numero": 999,
+   "publicado": "2017-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201707/05160631-lei14-920.pdf",
+   "arquivo": "05160631-lei14-920.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Decreto nº 51.803, de 10 de setembro de 2014.",
+   "tipo": "Decretos",
+   "numero": 51,
+   "publicado": "2026-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202609/08183025-decreto-n-51-803-2014-atualizado-ate-o-decreto-n-58-888-2026.pdf",
+   "arquivo": "08183025-decreto-n-51-803-2014-atualizado-ate-o-decreto-n-58-888-2026.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Decreto nº 51.518, de 26 de maio de 2014.",
    "tipo": "Decretos",
    "numero": 51,
    "publicado": "2026-07",
-   "url": "https://bombeiros.rs.gov.br/upload/arquivos/202607/13153006-decreto-estadual-n-51-803-2014-atualizado-ate-o-decreto-estadual-n-58-700-2026.pdf",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202607/13153006-decreto-estadual-n-51-803-2014-atualizado-ate-o-decreto-estadual-n-58-700-2026.pdf",
    "arquivo": "13153006-decreto-estadual-n-51-803-2014-atualizado-ate-o-decreto-estadual-n-58-700-2026.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "RTCBMRS nº 01/2024 – Diretrizes Básicas de Segurança Contra Incêndio (versão corrigida 08/06/2026)",
+   "titulo": "Decreto nº 52.596, de 14 de outubro de 2015",
+   "tipo": "Decretos",
+   "numero": 52,
+   "publicado": "2017-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201707/05164026-dec-52-596.pdf",
+   "arquivo": "05164026-dec-52-596.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "DECRETO Nº 53 897, de 25 Janeiro de 2018 (.pdf 168,46 KBytes)",
+   "tipo": "Decretos",
+   "numero": 53,
+   "publicado": "2018-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201801/30160004-decreto-n-53-897-de-25-janeiro-de-2018.pdf",
+   "arquivo": "30160004-decreto-n-53-897-de-25-janeiro-de-2018.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 01/2024 - Versão atualizada em 08/06/2026",
    "tipo": "Resoluções Técnicas",
    "numero": 1,
    "publicado": "2026-06",
-   "url": "https://bombeiros.rs.gov.br/upload/arquivos/202606/10144001-rtcbmrs-n-01-2024-diretrizes-basicas-de-seguranca-contra-incendio-versao-corrigida-08-06-2026.pdf",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10144001-rtcbmrs-n-01-2024-diretrizes-basicas-de-seguranca-contra-incendio-versao-corrigida-08-06-2026.pdf",
    "arquivo": "10144001-rtcbmrs-n-01-2024-diretrizes-basicas-de-seguranca-contra-incendio-versao-corrigida-08-06-2026.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "RTCBMRS nº 05, Parte 06/2025 – Fiscalização",
+   "titulo": "Clique aqui para realizar download da Nota de Atualização n.º 001/2026",
+   "tipo": "Resoluções Técnicas",
+   "numero": 1,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10144416-nota-de-atualizacao-n-001-2026-rtcbmrs-n-01-2024.pdf",
+   "arquivo": "10144416-nota-de-atualizacao-n-001-2026-rtcbmrs-n-01-2024.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 01/2022 - Versão corrigida",
+   "tipo": "Resoluções Técnicas",
+   "numero": 1,
+   "publicado": "2023-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202307/05141516-resolucao-tecnica-cbmrs-n-01-2022-versao-corrigida-04.pdf",
+   "arquivo": "05141516-resolucao-tecnica-cbmrs-n-01-2022-versao-corrigida-04.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica nº 001/BM- CCB /2003",
+   "tipo": "Resoluções Técnicas",
+   "numero": 1,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/06091407-resolucao-tecnica-n-001-utilizacao-de-tubulacao-de-cobre.pdf",
+   "arquivo": "06091407-resolucao-tecnica-n-001-utilizacao-de-tubulacao-de-cobre.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica nº 002/BM- CCB /2003",
+   "tipo": "Resoluções Técnicas",
+   "numero": 2,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/06091407-resolucao-tecnica-n-002-bloco-autonomo-de-iluminacao-de-emergencia.pdf",
+   "arquivo": "06091407-resolucao-tecnica-n-002-bloco-autonomo-de-iluminacao-de-emergencia.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica nº 003/BM- CCB /2003",
+   "tipo": "Resoluções Técnicas",
+   "numero": 3,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/06091413-resolucao-tecnica-n-003-anel-vermelho-nas-tubulacoes-contra-incendio-aparentes.pdf",
+   "arquivo": "06091413-resolucao-tecnica-n-003-anel-vermelho-nas-tubulacoes-contra-incendio-aparentes.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 02/2023",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2025-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202509/08175150-resolucao-tecnica-cbmrs-n-05-parte-02-2023.pdf",
+   "arquivo": "08175150-resolucao-tecnica-cbmrs-n-05-parte-02-2023.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 07/2025 - Versão Corrigida",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2025-02",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202502/19184504-resolucao-tecnica-cbmrs-n-05-parte-07-2025-versao-corrigida.pdf",
+   "arquivo": "19184504-resolucao-tecnica-cbmrs-n-05-parte-07-2025-versao-corrigida.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 03/2025",
    "tipo": "Resoluções Técnicas",
    "numero": 5,
    "publicado": "2025-01",
-   "url": "https://bombeiros.rs.gov.br/upload/arquivos/202501/17095516-rtcbmrs-n-05-parte-06-2025-fiscalizacao.pdf",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202501/17094733-rtcbmrs-n-05-parte-03-2025-pspci.pdf",
+   "arquivo": "17094733-rtcbmrs-n-05-parte-03-2025-pspci.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 05/2025",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2025-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202501/17094843-rtcbmrs-n-05-parte-05-2025-taxas.pdf",
+   "arquivo": "17094843-rtcbmrs-n-05-parte-05-2025-taxas.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 06/2025",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2025-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202501/17095516-rtcbmrs-n-05-parte-06-2025-fiscalizacao.pdf",
    "arquivo": "17095516-rtcbmrs-n-05-parte-06-2025-fiscalizacao.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "RTCBMRS nº 23/2025 – Sistemas Fotovoltaicos",
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 7.2/2021 - Versão corrigida",
    "tipo": "Resoluções Técnicas",
-   "numero": 23,
-   "publicado": "2025-12",
-   "url": "https://bombeiros.rs.gov.br/upload/arquivos/202512/05082121-rtcbmrs-n-23-2025-sistemas-fotovoltaicos.pdf",
-   "arquivo": "05082121-rtcbmrs-n-23-2025-sistemas-fotovoltaicos.pdf",
+   "numero": 5,
+   "publicado": "2023-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202312/05183933-rtcbmrs-n-05-parte-7-2-2021-versao-corrigida.pdf",
+   "arquivo": "05183933-rtcbmrs-n-05-parte-7-2-2021-versao-corrigida.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "RTCBMRS nº 32/2024 – Estruturas Subterrâneas",
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 06/2023",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2023-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202309/05105006-rtcbmrs-n-05-parte-06-2023-fiscalizacao.pdf",
+   "arquivo": "05105006-rtcbmrs-n-05-parte-06-2023-fiscalizacao.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 02/2022",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2023-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202301/01232147-resoluc-o-tecnica-cbmrs-n-05-parte-02-2022.pdf",
+   "arquivo": "01232147-resoluc-o-tecnica-cbmrs-n-05-parte-02-2022.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 05/2023",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2023-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202301/10100144-rtcbmrs-n-05-parte-05-2023-taxas.pdf",
+   "arquivo": "10100144-rtcbmrs-n-05-parte-05-2023-taxas.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 008/2025",
+   "tipo": "Resoluções Técnicas",
+   "numero": 8,
+   "publicado": "2025-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202501/17095603-portaria-cbmrs-n-008-2025-procedimentos-complementares-a-rtcbmrs-n-05-parte-06-2025.pdf",
+   "arquivo": "17095603-portaria-cbmrs-n-008-2025-procedimentos-complementares-a-rtcbmrs-n-05-parte-06-2025.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 09/2025 - Versão corrigida em 08/06/2026",
+   "tipo": "Resoluções Técnicas",
+   "numero": 9,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10151002-resolucao-tecnica-cbmrs-n-09-2025-cmar-versao-corrigida-08-06-2026.pdf",
+   "arquivo": "10151002-resolucao-tecnica-cbmrs-n-09-2025-cmar-versao-corrigida-08-06-2026.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 10/2024 - Versão corrigida",
+   "tipo": "Resoluções Técnicas",
+   "numero": 10,
+   "publicado": "2024-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202410/24124023-resolucao-tecnica-cbmrs-n-10-2024-acesso-de-viaturas-na-edificacao-versao-corrigida.pdf",
+   "arquivo": "24124023-resolucao-tecnica-cbmrs-n-10-2024-acesso-de-viaturas-na-edificacao-versao-corrigida.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 12/2021 - Versão corrigida",
+   "tipo": "Resoluções Técnicas",
+   "numero": 12,
+   "publicado": "2022-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202210/26150805-rtcbmrs-n-12-sinalizacao-de-emergencia-versao-corrigida.pdf",
+   "arquivo": "26150805-rtcbmrs-n-12-sinalizacao-de-emergencia-versao-corrigida.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 13/2025",
+   "tipo": "Resoluções Técnicas",
+   "numero": 13,
+   "publicado": "2025-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202501/17094900-rtcbmrs-n-13-2025-iluminacao-de-emergencia.pdf",
+   "arquivo": "17094900-rtcbmrs-n-13-2025-iluminacao-de-emergencia.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica nº 014/BM- CCB /2009",
+   "tipo": "Resoluções Técnicas",
+   "numero": 14,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/06091413-resolucao-tecnica-n-014-treinamento-de-prevencao-de-incendios.pdf",
+   "arquivo": "06091413-resolucao-tecnica-n-014-treinamento-de-prevencao-de-incendios.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 15 - Parte 01/2023",
+   "tipo": "Resoluções Técnicas",
+   "numero": 15,
+   "publicado": "2023-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202309/15085452-rtcbmrs-n-15-parte-01-2023-brigada-de-incendio.pdf",
+   "arquivo": "15085452-rtcbmrs-n-15-parte-01-2023-brigada-de-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 15 - Parte 01/2022",
+   "tipo": "Resoluções Técnicas",
+   "numero": 15,
+   "publicado": "2022-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202208/02175906-rtcbmrs-n-15-parte-01-2022-brigada-de-incendio.pdf",
+   "arquivo": "02175906-rtcbmrs-n-15-parte-01-2022-brigada-de-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 16/2017. Resolução Técnica CBMRS nº 17, Parte 01/2025 - Versão corrigida em 09/12/2026",
+   "tipo": "Resoluções Técnicas",
+   "numero": 16,
+   "publicado": "2026-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202612/11104914-rtcbmrs-n-17-parte-01-hidrantes-e-mangotinhos-versao-corrigida-em-09-12-2026.pdf",
+   "arquivo": "11104914-rtcbmrs-n-17-parte-01-hidrantes-e-mangotinhos-versao-corrigida-em-09-12-2026.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 18/202 5",
+   "tipo": "Resoluções Técnicas",
+   "numero": 18,
+   "publicado": "2025-05",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202505/22133228-rtcbmrs-n-18-2025-deteccao-e-alarme-de-incendio.pdf",
+   "arquivo": "22133228-rtcbmrs-n-18-2025-deteccao-e-alarme-de-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 22/2023 - Versão corrigida",
+   "tipo": "Resoluções Técnicas",
+   "numero": 22,
+   "publicado": "2023-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202311/13152933-resolucao-tecnica-cbmrs-n-22-2023-versao-atualizada.pdf",
+   "arquivo": "13152933-resolucao-tecnica-cbmrs-n-22-2023-versao-atualizada.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 22/2017",
+   "tipo": "Resoluções Técnicas",
+   "numero": 22,
+   "publicado": "2023-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202311/24140034-rtcbmrs-n-22-2017-silos-e-armazens-versao-corrigida.pdf",
+   "arquivo": "24140034-rtcbmrs-n-22-2017-silos-e-armazens-versao-corrigida.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 23/2025 - Versão Corrigida",
+   "tipo": "Resoluções Técnicas",
+   "numero": 23,
+   "publicado": "2026-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202609/21153823-resolucao-tecnica-cbmrs-n-23-2025-sistemas-fotovoltaicos-atualizada-em-17-09-2026.pdf",
+   "arquivo": "21153823-resolucao-tecnica-cbmrs-n-23-2025-sistemas-fotovoltaicos-atualizada-em-17-09-2026.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 31/2025",
+   "tipo": "Resoluções Técnicas",
+   "numero": 31,
+   "publicado": "2025-05",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202505/22133317-rtcbmrs-n-31-2025-camaras-frigorificas.pdf",
+   "arquivo": "22133317-rtcbmrs-n-31-2025-camaras-frigorificas.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica CBMRS nº 32/2024",
    "tipo": "Resoluções Técnicas",
    "numero": 32,
    "publicado": "2024-09",
-   "url": "https://bombeiros.rs.gov.br/upload/arquivos/202409/26172541-resolucao-tecnica-cbmrs-n-32-2024-estruturas-subterraneas.pdf",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202409/26172541-resolucao-tecnica-cbmrs-n-32-2024-estruturas-subterraneas.pdf",
    "arquivo": "26172541-resolucao-tecnica-cbmrs-n-32-2024-estruturas-subterraneas.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "RT de Implantação do SOL-CBMRS – Edição 2022",
+   "titulo": "Portaria CBMRS nº 068/2025",
+   "tipo": "Resoluções Técnicas",
+   "numero": 68,
+   "publicado": "2025-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202511/05172157-portaria-cbmrs-n-068-2025-procedimentos-complementares-a-rtcbmrs-n-05-parte-06.pdf",
+   "arquivo": "05172157-portaria-cbmrs-n-068-2025-procedimentos-complementares-a-rtcbmrs-n-05-parte-06.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 02",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2026-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202612/11104850-rtcbmrs-n-17-parte-01-2025-errata-02.pdf",
+   "arquivo": "11104850-rtcbmrs-n-17-parte-01-2025-errata-02.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2026-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202609/21153113-nota-de-retificacao-01-rtcbmrs-n-23-2025.pdf",
+   "arquivo": "21153113-nota-de-retificacao-01-rtcbmrs-n-23-2025.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 02",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10145126-rtcbmrs-n-09-2025-errata-02.pdf",
+   "arquivo": "10145126-rtcbmrs-n-09-2025-errata-02.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10150327-rtcbmrs-n-17-parte-01-2025-errata-01.pdf",
+   "arquivo": "10150327-rtcbmrs-n-17-parte-01-2025-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de atualização 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2026-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202604/02115343-rtcbmrs-n-17-parte-01-2025-nota-de-atualizacao-01.pdf",
+   "arquivo": "02115343-rtcbmrs-n-17-parte-01-2025-nota-de-atualizacao-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2025-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202510/31094710-rtcbmrs-n-09-2025-errata-01.pdf",
+   "arquivo": "31094710-rtcbmrs-n-09-2025-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 02",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2025-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202501/03205209-rtcbmrs-n-01-2024-errata-02.pdf",
+   "arquivo": "03205209-rtcbmrs-n-01-2024-errata-02.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica de Implantação do Sistema Online de Licenciamento do Corpo de Bombeiros Militar do Rio Grande do Sul - SOL-CBMRS - 4ª Edição 2022 - Versão corrigida",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2024-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202410/24120742-rtcbmrs-sol-cbmrs-4-edicao-2022-versao-corrigida.pdf",
+   "arquivo": "24120742-rtcbmrs-sol-cbmrs-4-edicao-2022-versao-corrigida.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2024-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202410/24125109-rtcbmrs-de-implantacao-do-sol-cbmrs-4-edicao-2022-errata-01.pdf",
+   "arquivo": "24125109-rtcbmrs-de-implantacao-do-sol-cbmrs-4-edicao-2022-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2024-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202410/24120605-rtcbmrs-n-01-2024-errata-01.pdf",
+   "arquivo": "24120605-rtcbmrs-n-01-2024-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2024-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202410/24120645-rtcbmrs-n-10-2024-errata-01.pdf",
+   "arquivo": "24120645-rtcbmrs-n-10-2024-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2023-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202311/13152937-rtcbmrs-n-22-2023-errata-01.pdf",
+   "arquivo": "13152937-rtcbmrs-n-22-2023-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2023-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202311/24141621-nota-de-retificacao-rtcbmrs-n-22-2017.pdf",
+   "arquivo": "24141621-nota-de-retificacao-rtcbmrs-n-22-2017.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 02",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2023-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202310/20114454-rtcbmrs-n-05-parte-7-2-2021-errata-02.pdf",
+   "arquivo": "20114454-rtcbmrs-n-05-parte-7-2-2021-errata-02.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2023-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202308/14144056-rtcbmrs-n-05-parte-06-2023-errata-01.pdf",
+   "arquivo": "14144056-rtcbmrs-n-05-parte-06-2023-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 04",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2023-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202307/05141454-rtcbmrs-n-01-2022-errata-04.pdf",
+   "arquivo": "05141454-rtcbmrs-n-01-2022-errata-04.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 02",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2022-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202210/26151306-rtcbmrs-n-12-2021-errata-02.pdf",
+   "arquivo": "26151306-rtcbmrs-n-12-2021-errata-02.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2022-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202208/17114927-rtcbmrs-n-12-2021-errata-01.pdf",
+   "arquivo": "17114927-rtcbmrs-n-12-2021-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica de Implantação do Sistema Online de Licenciamento do Corpo de Bombeiros Militar do Rio Grande do Sul - SOL-CBMRS - 3ª Edição 2022",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2022-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202207/01101323-rtcbmrs-sol-cbmrs-3-edicao-2022.pdf",
+   "arquivo": "01101323-rtcbmrs-sol-cbmrs-3-edicao-2022.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2022-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202206/09181349-rtcbmrs-n-01-2022-errata-01.pdf",
+   "arquivo": "09181349-rtcbmrs-n-01-2022-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 02",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2022-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202206/09181422-rtcbmrs-n-01-2022-errata-02.pdf",
+   "arquivo": "09181422-rtcbmrs-n-01-2022-errata-02.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 03",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2022-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202206/15160936-rtcbmrs-n-01-2022-errata-03.pdf",
+   "arquivo": "15160936-rtcbmrs-n-01-2022-errata-03.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica de Implantação do Sistema Online de Licenciamento do Corpo de Bombeiros Militar do Rio Grande do Sul - SOL-CBMRS - 2ª Edição 2022",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09100340-rtcbmrs-sol-cbmrs-2-edicao-2022.pdf",
+   "arquivo": "09100340-rtcbmrs-sol-cbmrs-2-edicao-2022.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Resolução Técnica de Implantação do Sistema Online de Licenciamento do Corpo de Bombeiros Militar do Rio Grande do Sul - SOL-CBMRS - Edição 2022",
    "tipo": "Resoluções Técnicas",
    "numero": 999,
    "publicado": "2022-02",
@@ -76,7 +580,43 @@
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Instrução Normativa nº 039/2022 – Licenciamento da SCI em veículos",
+   "titulo": "Instrução Normativa nº 011/ DSPCI / CCB /2017",
+   "tipo": "Instruções Normativas",
+   "numero": 11,
+   "publicado": "2022-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202201/26150807-instrucao-normativa-n-11-2017-atualizada-ate-a-rtcbmrs-n-05-parte-7-2-2021.pdf",
+   "arquivo": "26150807-instrucao-normativa-n-11-2017-atualizada-ate-a-rtcbmrs-n-05-parte-7-2-2021.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 036/CBMRS/ DSPCI /2022",
+   "tipo": "Instruções Normativas",
+   "numero": 36,
+   "publicado": "2022-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202201/26094941-instrucao-normativa-n-036-2022-tpci.pdf",
+   "arquivo": "26094941-instrucao-normativa-n-036-2022-tpci.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 037/CBMRS/ DSPCI /2022",
+   "tipo": "Instruções Normativas",
+   "numero": 37,
+   "publicado": "2022-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202206/21115727-instrucao-normativa-n-037-2022-area-de-armazenamento-de-glp.pdf",
+   "arquivo": "21115727-instrucao-normativa-n-037-2022-area-de-armazenamento-de-glp.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 038/CBMRS/ DSPCI /2022 - Versão corrigida",
+   "tipo": "Instruções Normativas",
+   "numero": 38,
+   "publicado": "2022-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202210/10182027-instrucao-normativa-n-038-2022-rooftop-e-areas-tecnicas-versao-corrigida.pdf",
+   "arquivo": "10182027-instrucao-normativa-n-038-2022-rooftop-e-areas-tecnicas-versao-corrigida.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 039/CBMRS/ DSPCI /2022",
    "tipo": "Instruções Normativas",
    "numero": 39,
    "publicado": "2022-12",
@@ -85,7 +625,97 @@
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Instrução Normativa nº 051/2023 – Eventos Temporários",
+   "titulo": "Instrução Normativa nº 040/CBMRS/ DSPCI /2022",
+   "tipo": "Instruções Normativas",
+   "numero": 40,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/09093036-instrucao-normativa-n-040-2022-recintos-subterraneos.pdf",
+   "arquivo": "09093036-instrucao-normativa-n-040-2022-recintos-subterraneos.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 041/CBMRS/ DSPCI /2022",
+   "tipo": "Instruções Normativas",
+   "numero": 41,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/12162326-instrucao-normativa-n-041-2022-brigada-de-incendio.pdf",
+   "arquivo": "12162326-instrucao-normativa-n-041-2022-brigada-de-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 042/CBMRS/ DSPCI /2022",
+   "tipo": "Instruções Normativas",
+   "numero": 42,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/12162412-instrucao-normativa-n-042-2022-assinatura-digital.pdf",
+   "arquivo": "12162412-instrucao-normativa-n-042-2022-assinatura-digital.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 043/CBMRS/ DSPCI /2022",
+   "tipo": "Instruções Normativas",
+   "numero": 43,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/12162440-instrucao-normativa-n-043-2022-calculo-populacional-em-a-2.pdf",
+   "arquivo": "12162440-instrucao-normativa-n-043-2022-calculo-populacional-em-a-2.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 044/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 44,
+   "publicado": "2023-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202304/27101850-instrucao-normativa-n-044-2023-alteracoes-de-dados-cadastrais.pdf",
+   "arquivo": "27101850-instrucao-normativa-n-044-2023-alteracoes-de-dados-cadastrais.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 045/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 45,
+   "publicado": "2023-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202304/27101933-instrucao-normativa-n-045-2023-corredor-enclausurado.pdf",
+   "arquivo": "27101933-instrucao-normativa-n-045-2023-corredor-enclausurado.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 046/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 46,
+   "publicado": "2023-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202308/01112254-instrucao-normativa-n-046-2022-calculo-populacional-em-a-2-e-b-2.pdf",
+   "arquivo": "01112254-instrucao-normativa-n-046-2022-calculo-populacional-em-a-2-e-b-2.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 047/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 47,
+   "publicado": "2023-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202308/16140403-instrucao-normativa-n-047-2023.pdf",
+   "arquivo": "16140403-instrucao-normativa-n-047-2023.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 048/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 48,
+   "publicado": "2023-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202311/08130244-instrucao-normativa-n-048-2023-areas-de-armazenamento-de-produtos-a-granel.pdf",
+   "arquivo": "08130244-instrucao-normativa-n-048-2023-areas-de-armazenamento-de-produtos-a-granel.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 050/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 50,
+   "publicado": "2023-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202311/08123403-instrucao-normativa-n-050-2023-portoes-da-frente.pdf",
+   "arquivo": "08123403-instrucao-normativa-n-050-2023-portoes-da-frente.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 051/CBMRS",
    "tipo": "Instruções Normativas",
    "numero": 51,
    "publicado": "2023-11",
@@ -94,16 +724,133 @@
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Instrução Normativa nº 058/CBMRS/DSPCI/2025 (versão corrigida)",
+   "titulo": "Instrução Normativa nº 052/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 52,
+   "publicado": "2023-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202312/04174742-instrucao-normativa-n-052-2023-sistema-de-hidrante-e-mangotinho.pdf",
+   "arquivo": "04174742-instrucao-normativa-n-052-2023-sistema-de-hidrante-e-mangotinho.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 053/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 53,
+   "publicado": "2023-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202312/04174740-instrucao-normativa-n-053-2023-sistema-de-deteccao-e-alarme-de-incendio.pdf",
+   "arquivo": "04174740-instrucao-normativa-n-053-2023-sistema-de-deteccao-e-alarme-de-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 054/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 54,
+   "publicado": "2023-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202312/04174737-instrucao-normativa-n-054-2023-ocupacao-f-11.pdf",
+   "arquivo": "04174737-instrucao-normativa-n-054-2023-ocupacao-f-11.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 055/CBMRS/ DSPCI /2023",
+   "tipo": "Instruções Normativas",
+   "numero": 55,
+   "publicado": "2023-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202312/04174735-instrucao-normativa-n-055-2023-ocupacao-f-12.pdf",
+   "arquivo": "04174735-instrucao-normativa-n-055-2023-ocupacao-f-12.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa n.º 056/CBMRS/DSPCI/2024",
+   "tipo": "Instruções Normativas",
+   "numero": 56,
+   "publicado": "2025-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/11144536-instrucao-normativa-n-056-cbmrs-dspci-2024-camaras-frigorificas-versao-atualizada.pdf",
+   "arquivo": "11144536-instrucao-normativa-n-056-cbmrs-dspci-2024-camaras-frigorificas-versao-atualizada.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 057/CBMRS/2024",
+   "tipo": "Instruções Normativas",
+   "numero": 57,
+   "publicado": "2024-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202404/12111139-instrucao-normativa-n-057-2024-aditivos.pdf",
+   "arquivo": "12111139-instrucao-normativa-n-057-2024-aditivos.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 058/CBMRS/ DSPCI /2025",
    "tipo": "Instruções Normativas",
    "numero": 58,
    "publicado": "2025-02",
-   "url": "https://bombeiros.rs.gov.br/upload/arquivos/202502/12190319-instrucao-normativa-n-058-cbmrs-dspci-2025-versao-corrigida.pdf",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202502/12190319-instrucao-normativa-n-058-cbmrs-dspci-2025-versao-corrigida.pdf",
    "arquivo": "12190319-instrucao-normativa-n-058-cbmrs-dspci-2025-versao-corrigida.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Instrução Normativa nº 067/CBMRS/DSPCI/2025",
+   "titulo": "Instrução Normativa nº 059/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 59,
+   "publicado": "2025-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202504/04130301-instrucao-normativa-n-059-2025.pdf",
+   "arquivo": "04130301-instrucao-normativa-n-059-2025.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 060/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 60,
+   "publicado": "2025-05",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202505/15123745-instrucao-normativa-n-060-2025-ppci-danificados-pela-enchente-de-2024.pdf",
+   "arquivo": "15123745-instrucao-normativa-n-060-2025-ppci-danificados-pela-enchente-de-2024.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 061/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 61,
+   "publicado": "2025-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202506/13084228-instrucao-normativa-n-061-cbmrs-dspci-2025-tipo-de-escada-para-ocupacao-da-divisao-a-2.pdf",
+   "arquivo": "13084228-instrucao-normativa-n-061-cbmrs-dspci-2025-tipo-de-escada-para-ocupacao-da-divisao-a-2.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 062/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 62,
+   "publicado": "2025-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202506/13085116-instrucao-normativa-n-062-cbmrs-dspci-2025-escadas-em-torres-de-vigilancia-da-ocupacao-h-5.pdf",
+   "arquivo": "13085116-instrucao-normativa-n-062-cbmrs-dspci-2025-escadas-em-torres-de-vigilancia-da-ocupacao-h-5.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 063/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 63,
+   "publicado": "2025-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202507/31221212-instrucao-normativa-n-063-2025.pdf",
+   "arquivo": "31221212-instrucao-normativa-n-063-2025.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 065/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 65,
+   "publicado": "2025-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/11141120-instrucao-normativa-n-065-2025-area-de-armazenamento-de-glp.pdf",
+   "arquivo": "11141120-instrucao-normativa-n-065-2025-area-de-armazenamento-de-glp.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 066/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 66,
+   "publicado": "2025-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202509/30163735-instrucao-normativa-n-066-2025-estabelece-instrucoes-normativas-complementares-a-rtcbmrs-n-11-parte-1-2016.pdf",
+   "arquivo": "30163735-instrucao-normativa-n-066-2025-estabelece-instrucoes-normativas-complementares-a-rtcbmrs-n-11-parte-1-2016.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 067/CBMRS/ DSPCI /2025",
    "tipo": "Instruções Normativas",
    "numero": 67,
    "publicado": "2025-11",
@@ -112,7 +859,34 @@
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Instrução Normativa nº 071/CBMRS/DSPCI/2026 – Atividades econômicas de baixo risco",
+   "titulo": "Instrução Normativa nº 068/CBMRS/ DSPCI /2025",
+   "tipo": "Instruções Normativas",
+   "numero": 68,
+   "publicado": "2025-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202512/26073946-instrucao-normativa-n-068-cbmrs-dspci-2025-ocupacoes-f-5-f-6-f-11-e-f-12.pdf",
+   "arquivo": "26073946-instrucao-normativa-n-068-cbmrs-dspci-2025-ocupacoes-f-5-f-6-f-11-e-f-12.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 069/CBMRS/ DSPCI /2026",
+   "tipo": "Instruções Normativas",
+   "numero": 69,
+   "publicado": "2026-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202604/06150802-instrucao-normativa-n-069-cbmrs-dspci-2026-taxa-de-fact-para-vistoria-parcial-de-areas.pdf",
+   "arquivo": "06150802-instrucao-normativa-n-069-cbmrs-dspci-2026-taxa-de-fact-para-vistoria-parcial-de-areas.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Normativa nº 070/CBMRS/ DSPCI /2026",
+   "tipo": "Instruções Normativas",
+   "numero": 70,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/11100828-instrucao-normativa-n-070-cbmrs-dspci-2026-acesso-de-viaturas-na-edificacao.pdf",
+   "arquivo": "11100828-instrucao-normativa-n-070-cbmrs-dspci-2026-acesso-de-viaturas-na-edificacao.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para acessar a Instrução Normativa n.º 071/CBMRS/DSPCI/2026 - Estabelece instruções normativas complementares aos itens 3.1 e 3.5 do Anexo \"C\" da Resolução Técnica CBMRS n.º 05, Parte 02/2023.",
    "tipo": "Instruções Normativas",
    "numero": 71,
    "publicado": "2026-07",
@@ -121,12 +895,615 @@
    "encontrado_em": "2026-12-17"
   },
   {
-   "titulo": "Minuta de RTCBMRS – Brigada de Incêndio (2022)",
-   "tipo": "Minutas e Consultas Públicas",
+   "titulo": "Instrução Normativa nº 072/CBMRS/ DSPCI /2026",
+   "tipo": "Instruções Normativas",
+   "numero": 72,
+   "publicado": "2026-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202612/14160634-instrucao-normativa-n-072-cbmrs-dspci-2026-preenchimento-da-art-no-ppci-e-pspci.pdf",
+   "arquivo": "14160634-instrucao-normativa-n-072-cbmrs-dspci-2026-preenchimento-da-art-no-ppci-e-pspci.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de atualização",
+   "tipo": "Instruções Normativas",
    "numero": 999,
-   "publicado": "2022-04",
-   "url": "https://bombeiros.rs.gov.br/upload/arquivos/202204/05161911-minuta-de-rtcbmrs-brigada-de-incendio.pdf",
-   "arquivo": "05161911-minuta-de-rtcbmrs-brigada-de-incendio.pdf",
+   "publicado": "2025-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/11141043-nota-de-atualizacao-instrucao-normativa-n-056-cbmrs-dspci-2024.pdf",
+   "arquivo": "11141043-nota-de-atualizacao-instrucao-normativa-n-056-cbmrs-dspci-2024.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 02",
+   "tipo": "Instruções Normativas",
+   "numero": 999,
+   "publicado": "2022-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202210/10182009-instrucao-normativa-n-038-2022-errata-02.pdf",
+   "arquivo": "10182009-instrucao-normativa-n-038-2022-errata-02.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da nota de retificação 01",
+   "tipo": "Instruções Normativas",
+   "numero": 999,
+   "publicado": "2022-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202208/25150953-instrucao-normativa-n-038-2022-errata-01.pdf",
+   "arquivo": "25150953-instrucao-normativa-n-038-2022-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "PORTARIA CBMRS N° 009, DE 18 DE JANEIRO DE 2024. (.pdf 46,57 KBytes)",
+   "tipo": "Portarias",
+   "numero": 9,
+   "publicado": "2024-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202401/25153238-materia947078.pdf",
+   "arquivo": "25153238-materia947078.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS n.º 011/2018",
+   "tipo": "Portarias",
+   "numero": 11,
+   "publicado": "2018-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201810/17155513-portaria-cbmrs-dspci-n-011-2018.pdf",
+   "arquivo": "17155513-portaria-cbmrs-dspci-n-011-2018.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 039/2024 - Transição da organização administro operacional no âmbito da Segurança Contra Incêndio (.pdf 223,20 KBytes)",
+   "tipo": "Portarias",
+   "numero": 39,
+   "publicado": "2024-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202404/09135311-portaria-cbmrs-n-039-2024-transicao-da-organizacao-administro-operacional-no-ambito-da-sci.pdf",
+   "arquivo": "09135311-portaria-cbmrs-n-039-2024-transicao-da-organizacao-administro-operacional-no-ambito-da-sci.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "PORTARIA Nº 046, DE 23 DE MARÇO DE 2023",
+   "tipo": "Portarias",
+   "numero": 46,
+   "publicado": "2023-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202304/10142032-046-portaria-gabinete-alteracao-ri-geral-revisada-27-mar.pdf",
+   "arquivo": "10142032-046-portaria-gabinete-alteracao-ri-geral-revisada-27-mar.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 048/2023 - Versão corrigida",
+   "tipo": "Portarias",
+   "numero": 48,
+   "publicado": "2023-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202304/13110655-portaria-cbmrs-n-048-2023-carga-incendio.pdf",
+   "arquivo": "13110655-portaria-cbmrs-n-048-2023-carga-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 052/2025",
+   "tipo": "Portarias",
+   "numero": 52,
+   "publicado": "2025-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202508/15105642-portaria-cbmrs-n-052-2025-carga-incendio.pdf",
+   "arquivo": "15105642-portaria-cbmrs-n-052-2025-carga-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 060/2024",
+   "tipo": "Portarias",
+   "numero": 60,
+   "publicado": "2024-05",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202405/29155937-portaria-cbmrs-n-060-2024-procedimentos-transitorios-durante-o-estado-de-calamidade.pdf",
+   "arquivo": "29155937-portaria-cbmrs-n-060-2024-procedimentos-transitorios-durante-o-estado-de-calamidade.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 061/2022",
+   "tipo": "Portarias",
+   "numero": 61,
+   "publicado": "2022-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202208/02182027-portaria-n-061-2022-reproducao-e-inutilizacao-de-ppci-e-da-outras-providencias.pdf",
+   "arquivo": "02182027-portaria-n-061-2022-reproducao-e-inutilizacao-de-ppci-e-da-outras-providencias.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 067/2025",
+   "tipo": "Portarias",
+   "numero": 67,
+   "publicado": "2025-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202511/05143828-portaria-cbmrs-n-067-2025-cotase.pdf",
+   "arquivo": "05143828-portaria-cbmrs-n-067-2025-cotase.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria nº 069/EMBM, de 18 de novembro de 1999. Portaria nº 090/BM/ EMBM/ 2000",
+   "tipo": "Portarias",
+   "numero": 69,
+   "publicado": "2026-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202612/08171141-portaria-n-090-bm-embm-2000.pdf",
+   "arquivo": "08171141-portaria-n-090-bm-embm-2000.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 095/2023",
+   "tipo": "Portarias",
+   "numero": 95,
+   "publicado": "2023-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202307/31174958-portaria-cbmrs-n-095-2023.pdf",
+   "arquivo": "31174958-portaria-cbmrs-n-095-2023.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 103/2024",
+   "tipo": "Portarias",
+   "numero": 103,
+   "publicado": "2024-09",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202409/02160028-portaria-cbmrs-n-103-2024.pdf",
+   "arquivo": "02160028-portaria-cbmrs-n-103-2024.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria CBMRS nº 123/2022",
+   "tipo": "Portarias",
+   "numero": 123,
+   "publicado": "2022-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202210/19110321-portaria-cbmrs-n-123-2022-certidao-de-situacao-cadastral.pdf",
+   "arquivo": "19110321-portaria-cbmrs-n-123-2022-certidao-de-situacao-cadastral.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria nº 186/2016/SSP-RS",
+   "tipo": "Portarias",
+   "numero": 186,
+   "publicado": "2017-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201707/05142712-portaria-186.pdf",
+   "arquivo": "05142712-portaria-186.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Portaria nº 186 de 03ago16 doe 149 pg 39 05 08 2016",
+   "tipo": "Portarias",
+   "numero": 186,
+   "publicado": "2017-07",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201707/05160015-portaria-n-186-de-03ago16-doe-149-pg-39-05-08-2016.pdf",
+   "arquivo": "05160015-portaria-n-186-de-03ago16-doe-149-pg-39-05-08-2016.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Nota de Retificação",
+   "tipo": "Portarias",
+   "numero": 999,
+   "publicado": "2023-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202304/13110809-portaria-n-048-2023-errata-01.pdf",
+   "arquivo": "13110809-portaria-n-048-2023-errata-01.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Parecer Técnico nº 001",
+   "tipo": "Outros",
+   "numero": 1,
+   "publicado": "2026-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202603/12124252-parecer-tecnico-n-001-cbmrs-dspci-2026.pdf",
+   "arquivo": "12124252-parecer-tecnico-n-001-cbmrs-dspci-2026.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Parecer Técnico nº 001",
+   "tipo": "Outros",
+   "numero": 1,
+   "publicado": "2025-04",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202504/09144216-parecer-tecnico-n-001-cbmrs-dspci-2025-entrada-em-vigor-das-novas-it.pdf",
+   "arquivo": "09144216-parecer-tecnico-n-001-cbmrs-dspci-2025-entrada-em-vigor-das-novas-it.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Parecer Técnico nº 001",
+   "tipo": "Outros",
+   "numero": 1,
+   "publicado": "2024-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202412/05174736-parecer-tecnico-n-001-cbmrs-dspci-2024-assinatura-do-plano-de-fogo.pdf",
+   "arquivo": "05174736-parecer-tecnico-n-001-cbmrs-dspci-2024-assinatura-do-plano-de-fogo.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Parecer Técnico nº 002/2016",
+   "tipo": "Outros",
+   "numero": 2,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/12224603-parecer-tecnico-n-002-2016-uso-de-norma-francesa-de-spda.pdf",
+   "arquivo": "12224603-parecer-tecnico-n-002-2016-uso-de-norma-francesa-de-spda.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Parecer Técnico nº 003/2017",
+   "tipo": "Outros",
+   "numero": 3,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/12225206-parecer-tecnico-n-003-dspci-ccbm-2017.pdf",
+   "arquivo": "12225206-parecer-tecnico-n-003-dspci-ccbm-2017.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 10/2025",
+   "tipo": "Outros",
+   "numero": 10,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25170919-it-10-25-controle-de-material-de-acabamento-e-revestimento.pdf",
+   "arquivo": "25170919-it-10-25-controle-de-material-de-acabamento-e-revestimento.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 10/2019",
+   "tipo": "Outros",
+   "numero": 10,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142048-it-10-19.pdf",
+   "arquivo": "09142048-it-10-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Parecer Técnico nº 010/2017",
+   "tipo": "Outros",
+   "numero": 10,
+   "publicado": "2017-08",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201708/15103857-parecer-tecnico-n-010-2017-prorrogracao-da-validade-dos-appci.pdf",
+   "arquivo": "15103857-parecer-tecnico-n-010-2017-prorrogracao-da-validade-dos-appci.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171132-it-15-25-parte-1-regras-gerais.pdf",
+   "arquivo": "25171132-it-15-25-parte-1-regras-gerais.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171247-it-15-25-parte-2-conceitos-definicoes-e-componentes-do-sistema.pdf",
+   "arquivo": "25171247-it-15-25-parte-2-conceitos-definicoes-e-componentes-do-sistema.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171339-it-15-25-parte-3-controle-de-fumaca-natural-em-edificacoes-comerciais-industriais-e-depositos.pdf",
+   "arquivo": "25171339-it-15-25-parte-3-controle-de-fumaca-natural-em-edificacoes-comerciais-industriais-e-depositos.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171418-it-15-25-parte-4-controle-de-fumaca-natural-nas-demais-ocupacoes.pdf",
+   "arquivo": "25171418-it-15-25-parte-4-controle-de-fumaca-natural-nas-demais-ocupacoes.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171526-it-15-25-parte-5-controle-de-fumaca-mecanico.pdf",
+   "arquivo": "25171526-it-15-25-parte-5-controle-de-fumaca-mecanico.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171612-it-15-25-parte-6-controle-de-fumaca-em-rotas-de-fuga-horizontais-protegidas-e-subsolos.pdf",
+   "arquivo": "25171612-it-15-25-parte-6-controle-de-fumaca-em-rotas-de-fuga-horizontais-protegidas-e-subsolos.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171649-it-15-25-parte-7-atrios.pdf",
+   "arquivo": "25171649-it-15-25-parte-7-atrios.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171725-it-15-25-parte-8-aspectos-de-seguranca.pdf",
+   "arquivo": "25171725-it-15-25-parte-8-aspectos-de-seguranca.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2025",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171802-it-15-25-parte-9-situacoes-especificas-em-subsolos-e-edificacoes-sem-janelas.pdf",
+   "arquivo": "25171802-it-15-25-parte-9-situacoes-especificas-em-subsolos-e-edificacoes-sem-janelas.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142101-it-15-1-19.pdf",
+   "arquivo": "09142101-it-15-1-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142117-it-15-2-19.pdf",
+   "arquivo": "09142117-it-15-2-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142134-it-15-3-19.pdf",
+   "arquivo": "09142134-it-15-3-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142151-it-15-4-19.pdf",
+   "arquivo": "09142151-it-15-4-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142205-it-15-5-19.pdf",
+   "arquivo": "09142205-it-15-5-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142218-it-15-6-19.pdf",
+   "arquivo": "09142218-it-15-6-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142232-it-15-7-19.pdf",
+   "arquivo": "09142232-it-15-7-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 15/2019",
+   "tipo": "Outros",
+   "numero": 15,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142247-it-15-8-19.pdf",
+   "arquivo": "09142247-it-15-8-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Parecer Técnico nº 021/2015",
+   "tipo": "Outros",
+   "numero": 21,
+   "publicado": "2017-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/201706/12224106-parecer-tecnico-n-021-esclarece-procedimentos-acerca-dos-treinamentos-de-prevencao-e-combate-a-incendio.pdf",
+   "arquivo": "12224106-parecer-tecnico-n-021-esclarece-procedimentos-acerca-dos-treinamentos-de-prevencao-e-combate-a-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 25/2025",
+   "tipo": "Outros",
+   "numero": 25,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171843-it-25-25-liquidos-igniferos-parte-1.pdf",
+   "arquivo": "25171843-it-25-25-liquidos-igniferos-parte-1.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 25/2025",
+   "tipo": "Outros",
+   "numero": 25,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171922-it-25-25-liquidos-igniferos-parte-2.pdf",
+   "arquivo": "25171922-it-25-25-liquidos-igniferos-parte-2.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 25/2025",
+   "tipo": "Outros",
+   "numero": 25,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25171959-it-25-25-liquidos-igniferos-parte-3.pdf",
+   "arquivo": "25171959-it-25-25-liquidos-igniferos-parte-3.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 25/2025",
+   "tipo": "Outros",
+   "numero": 25,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25172051-it-25-25-liquidos-igniferos-parte-4.pdf",
+   "arquivo": "25172051-it-25-25-liquidos-igniferos-parte-4.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 25/2025",
+   "tipo": "Outros",
+   "numero": 25,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25172135-it-25-25-liquidos-igniferos-parte-5.pdf",
+   "arquivo": "25172135-it-25-25-liquidos-igniferos-parte-5.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 37/2025",
+   "tipo": "Outros",
+   "numero": 37,
+   "publicado": "2025-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202503/25172226-it-37-25-subestacao-eletrica.pdf",
+   "arquivo": "25172226-it-37-25-subestacao-eletrica.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Instrução Técnica CBPMESP nº 37/2019",
+   "tipo": "Outros",
+   "numero": 37,
+   "publicado": "2022-03",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202203/09142300-it-37-19.pdf",
+   "arquivo": "09142300-it-37-19.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Anotação de Responsabilidade Técnica",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2026-11",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202611/10181122-orientacoes-art-atualizado-em-10-11-2026.pdf",
+   "arquivo": "10181122-orientacoes-art-atualizado-em-10-11-2026.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da Nota de Atualização do Anexo \"M.3\" - Laudo de CMR",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10124602-nota-de-atualizacao-anexo-m-3-laudo-de-cmr.pdf",
+   "arquivo": "10124602-nota-de-atualizacao-anexo-m-3-laudo-de-cmr.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da Nota de Atualização do Anexo \"M.3\" - Laudo de CMR",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10125636-nota-de-atualizacao-laudo-de-cmr-construcao-provisoria.pdf",
+   "arquivo": "10125636-nota-de-atualizacao-laudo-de-cmr-construcao-provisoria.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da Nota de Atualização do Anexo \"A\" - Laudo de CMAR",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10131921-nota-de-atualizacao-laudo-de-cmar-estabelecimentos-destinados-a-restricao-de-liberdade.pdf",
+   "arquivo": "10131921-nota-de-atualizacao-laudo-de-cmar-estabelecimentos-destinados-a-restricao-de-liberdade.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da Nota de Atualização do Anexo \"C\" - Laudo de CMAR",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10134220-nota-de-atualizacao-laudo-de-cmar-centros-esportivos-e-de-exibicao.pdf",
+   "arquivo": "10134220-nota-de-atualizacao-laudo-de-cmar-centros-esportivos-e-de-exibicao.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da Nota de Atualização do Anexo \"D\" - Laudo de CMR",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2026-06",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202606/10140743-nota-de-atualizacao-laudo-de-cmr-silos-e-armazens-graneleiros.pdf",
+   "arquivo": "10140743-nota-de-atualizacao-laudo-de-cmr-silos-e-armazens-graneleiros.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download da Nota de Atualização do Anexo \"M.4\" - Laudo de CMAR",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2025-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202510/29170304-nota-de-atualizacao-laudo-de-cmar.pdf",
+   "arquivo": "29170304-nota-de-atualizacao-laudo-de-cmar.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do anexo único em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2025-02",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202502/12185526-fal-em-formato-editavel.pdf",
+   "arquivo": "12185526-fal-em-formato-editavel.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do anexo em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/20145821-anexo-m1-laudo-tecnico-de-compartimentacao-de-areas.pdf",
+   "arquivo": "20145821-anexo-m1-laudo-tecnico-de-compartimentacao-de-areas.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do anexo em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/20143531-anexo-m2-laudo-tecnico-de-isolamento-de-riscos.pdf",
+   "arquivo": "20143531-anexo-m2-laudo-tecnico-de-isolamento-de-riscos.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do anexo em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/20143601-anexo-m3-laudo-tecnico-de-seguranca-estrutural-em-incendio.pdf",
+   "arquivo": "20143601-anexo-m3-laudo-tecnico-de-seguranca-estrutural-em-incendio.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do anexo em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/20143635-anexo-m4-laudo-tecnico-de-cmar.pdf",
+   "arquivo": "20143635-anexo-m4-laudo-tecnico-de-cmar.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do anexo em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2022-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202212/20143700-anexo-m5-laudo-de-equipamentos-de-utilizacao-de-publico.pdf",
+   "arquivo": "20143700-anexo-m5-laudo-de-equipamentos-de-utilizacao-de-publico.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do Anexo A em formato .doc. Clique aqui para realizar download do Anexo “A” em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2022-10",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202210/28103004-anexo-a-requerimento-de-situacao-cadastral-de-ppci-pspci.pdf",
+   "arquivo": "28103004-anexo-a-requerimento-de-situacao-cadastral-de-ppci-pspci.pdf",
+   "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Clique aqui para realizar download do anexo “B.1” em formato editável",
+   "tipo": "Outros",
+   "numero": 999,
+   "publicado": "2022-01",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202201/26151444-anexo-b-1.pdf",
+   "arquivo": "26151444-anexo-b-1.pdf",
    "encontrado_em": "2026-12-17"
   }
  ]
