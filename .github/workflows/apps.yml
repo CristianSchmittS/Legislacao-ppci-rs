@@ -8,6 +8,7 @@ on:
       - "docs/*.html"
       - "docs/*.js"
       - "docs/*.css"
+      - "docs/*.png"
       - "desktop/**"
       - "mobile/**"
       - ".github/workflows/apps.yml"
@@ -50,8 +51,8 @@ jobs:
           cd mobile
           npm install
           npx cap add android
-          mkdir -p assets && cp icon-1024.png assets/icon-only.png && cp icon-1024.png assets/icon-foreground.png
-          npx @capacitor/assets generate --android --iconBackgroundColor "#b71c1c" --splashBackgroundColor "#b71c1c" || echo "icone padrao"
+          mkdir -p assets && cp icon-1024.png assets/icon-only.png && cp icon-foreground.png assets/icon-foreground.png && cp icon-background.png assets/icon-background.png
+          npx @capacitor/assets generate --android --splashBackgroundColor "#0e0e11" --splashBackgroundColorDark "#0e0e11"
           npx cap sync android
           cd android
           chmod +x gradlew

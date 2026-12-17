@@ -1,7 +1,8 @@
 const CORES = {
-  "Leis": "#6d28d9", "Decretos": "#2563eb", "Resoluções Técnicas": "#c62828",
-  "Instruções Normativas": "#ea580c", "Portarias": "#0f766e",
-  "Minutas e Consultas Públicas": "#71717a", "Outros": "#52525b"
+  "Leis": "#b388ff", "Decretos": "#64b5f6", "Resoluções Técnicas": "#ff5252",
+  "Instruções Normativas": "#ffab40", "Portarias": "#4db6ac", "Pareceres Técnicos": "#f06292",
+  "Anexos e Formulários": "#aed581", "Minutas e Consultas Públicas": "#a1a1aa",
+  "ITs CBPMESP (referência)": "#90a4ae", "Outros": "#8d8d99"
 };
 const ORDEM_TIPOS = Object.keys(CORES);
 const $ = s => document.querySelector(s);

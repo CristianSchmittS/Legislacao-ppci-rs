@@ -42,7 +42,8 @@ IGNORAR = ["carta-de-servico", "carta de servi", "regimento-interno", "edital", 
            "licitac", "pregao", "balanco", "relatorio-de-gestao", "scab", "it-0", "noticia"]
 
 TIPOS = ["Leis", "Decretos", "Resoluções Técnicas", "Instruções Normativas", "Portarias",
-         "Minutas e Consultas Públicas", "Outros"]
+         "Pareceres Técnicos", "Anexos e Formulários", "Minutas e Consultas Públicas",
+         "ITs CBPMESP (referência)", "Outros"]
 
 UA = "Mozilla/5.0 (compatible; legislacao-ppci-rs; +https://github.com)"
 CTX = ssl.create_default_context()
@@ -93,6 +94,17 @@ class Links(HTMLParser):
 
 def tipo_do_doc(nome, texto):
     s = sem_acento(nome + " " + texto)
+    if "cbpmesp" in s or "cbpm-sp" in s or re.search(r"\bit[- ]?sp\b", s):
+        return "ITs CBPMESP (referência)"
+    if "parecer" in s:
+        return "Pareceres Técnicos"
+    n = sem_acento(nome)
+    if re.search(r"instrucao-normativa|\bin-n?-?\d", n):
+        return "Instruções Normativas"
+    if re.search(r"rtcbmrs|resolucao-tecnica", n) and "minuta" not in n:
+        return "Resoluções Técnicas"
+    if re.search(r"anexo|formulario|editavel|nota de atualizacao|modelo de|laudo", s):
+        return "Anexos e Formulários"
     if "minuta" in s or "consulta publica" in s or "consulta-publica" in s:
         return "Minutas e Consultas Públicas"
     if re.search(r"\b(lec|lei[- ]complementar|lei)\b|14[-. ]?376|14[-. ]?924", s):
@@ -119,6 +131,11 @@ def publicado(url):
 
 
 def titulo(nome, texto):
+    texto = re.sub(r"\s*\(\.?pdf[^)]*\)\s*$", "", texto or "", flags=re.I).strip()
+    texto = re.sub(r"^clique aqui( para)?( realizar)?( o)? download d[aoe]s?\s+", "", texto, flags=re.I).strip()
+    texto = re.sub(r"\s*clique aqui.*$", "", texto, flags=re.I).strip()
+    if texto:
+        texto = texto[:1].upper() + texto[1:]
     if texto and len(texto) > 8 and not texto.lower().endswith(".pdf"):
         return texto
     t = re.sub(r"^\d{6,}-", "", nome[:-4] if nome.lower().endswith(".pdf") else nome)
@@ -219,6 +236,16 @@ def main():
             "arquivo": nome,
             "encontrado_em": anterior.get(url, {}).get("encontrado_em", hoje),
         })
+    from collections import Counter
+    for d in docs:
+        if re.match(r"(?i)nota de (retifica|atualiza)", d["titulo"]):
+            d["titulo"] = f'{d["titulo"]} – {titulo(d["arquivo"], "")}'
+    rep = Counter(d["titulo"] for d in docs)
+    for d in docs:
+        if rep[d["titulo"]] > 1:
+            extra = titulo(d["arquivo"], "")
+            if extra.lower() != d["titulo"].lower():
+                d["titulo"] = f'{d["titulo"]} – {extra}'
     docs.sort(key=lambda d: (TIPOS.index(d["tipo"]), d["numero"], [-ord(c) for c in d["publicado"]]))
 
     novos = [d for d in docs if d["url"] not in anterior]

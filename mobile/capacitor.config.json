@@ -2,5 +2,5 @@
   "appId": "br.com.engfor.legislacaoppci",
   "appName": "Legislação PPCI RS",
   "webDir": "www",
-  "android": { "backgroundColor": "#b71c1c" }
+  "android": { "backgroundColor": "#0e0e11" }
 }

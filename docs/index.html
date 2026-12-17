@@ -5,23 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Legislação PPCI RS</title>
 <meta name="description" content="Legislação de segurança, prevenção e proteção contra incêndio do CBMRS, sempre atualizada.">
-<meta name="theme-color" content="#b71c1c">
+<meta name="theme-color" content="#0e0e11">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="topo">
-    <img src="icon.svg" alt="" class="logo">
+    <img src="logo.png" alt="" class="logo">
     <div>
-      <h1>Legislação PPCI RS</h1>
+      <h1>Legislação <span>PPCI RS</span></h1>
       <p id="sub">Carregando…</p>
     </div>
     <button id="instalar" hidden>Instalar app</button>
   </div>
-  <input id="busca" type="search" placeholder="Buscar: RT 11, saídas de emergência, IN 067, GLP…" autocomplete="off">
+  <div class="busca"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+  <input id="busca" type="search" placeholder="Buscar: RT 11, saídas de emergência, IN 067, GLP…" autocomplete="off"></div>
   <nav id="filtros"></nav>
 </header>
 

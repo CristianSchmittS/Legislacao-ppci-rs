@@ -5,7 +5,7 @@ const path = require("path");
 function criar() {
   const win = new BrowserWindow({
     width: 1100, height: 800, minWidth: 380, minHeight: 500,
-    title: "Legislação PPCI RS", backgroundColor: "#f4f4f5",
+    title: "Legislação PPCI RS", backgroundColor: "#0e0e11",
     icon: path.join(__dirname, "web", "icon-512.png"),
     webPreferences: { preload: path.join(__dirname, "preload.js"), contextIsolation: true }
   });
