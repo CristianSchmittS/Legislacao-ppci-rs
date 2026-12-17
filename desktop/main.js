@@ -13,7 +13,7 @@ ipcMain.handle("baixar", async (e, url, nome) => {
   const buf = Buffer.from(await r.arrayBuffer());
   if (buf.length < 100 || buf.slice(0, 4).toString() !== "%PDF") throw new Error("não é PDF");
   fs.writeFileSync(path.join(pastaPdfs(), seguro(nome)), buf);
-  return true;
+  return buf.length;
 });
 ipcMain.handle("abrirLocal", async (e, nome) => {
   const f = path.join(pastaPdfs(), seguro(nome));
@@ -23,6 +23,7 @@ ipcMain.handle("abrirLocal", async (e, nome) => {
   return true;
 });
 ipcMain.handle("listar", () => fs.readdirSync(pastaPdfs()).filter(f => f.toLowerCase().endsWith(".pdf")));
+ipcMain.handle("apagar", (e, nome) => { fs.rmSync(path.join(pastaPdfs(), seguro(nome)), { force: true }); return true; });
 ipcMain.handle("apagarTudo", () => { fs.rmSync(pastaPdfs(), { recursive: true, force: true }); return true; });
 
 function criar() {

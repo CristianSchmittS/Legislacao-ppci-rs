@@ -53,3 +53,10 @@ dialog button:disabled{opacity:.5}
 .dica{font-size:12px!important}
 .acoes{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#26262e;color:#fff;border:1px solid var(--line);padding:11px 16px;border-radius:12px;font-size:14px;z-index:20;box-shadow:0 6px 20px #0008;max-width:90%}
+
+.lado{display:flex;flex-direction:column;align-items:center;gap:6px}
+.salvar{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;width:30px;height:28px;font-size:15px;cursor:pointer;line-height:1}
+.salvar.on{color:#69f0ae;border-color:#69f0ae66;background:#69f0ae14}
+dialog details{margin:10px 0;border-top:1px solid var(--line);padding-top:8px}
+dialog summary{cursor:pointer;color:var(--mut);font-size:14px}
+dialog .chk{font-size:14px;margin:8px 0}

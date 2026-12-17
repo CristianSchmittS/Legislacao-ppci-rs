@@ -50,13 +50,16 @@
 </footer>
 <dialog id="painel">
   <h2>Usar sem internet</h2>
-  <p>Baixe os PDFs para o aparelho e abra mesmo sem sinal. Os documentos salvos mostram <span class="off">✓ offline</span>.</p>
+  <p>Você escolhe o que fica no aparelho, para não ocupar espaço à toa. Toque no <b>⬇</b> ao lado de um documento para salvar só ele; o <span class="off">✓</span> mostra o que já está salvo (toque de novo para remover).</p>
+  <label class="chk"><input type="checkbox" id="offFavs"> Salvar automaticamente os meus favoritos ★</label>
   <div class="prog"><div id="offBarra"></div></div>
   <p id="offStatus"></p>
-  <button id="offBaixar" class="prim">⬇ Baixar todos agora</button>
-  <label class="chk"><input type="checkbox" id="offAuto"> Baixar sozinho os documentos novos quando tiver internet</label>
-  <p class="dica">Dica: use Wi-Fi na primeira vez, são todos os documentos.</p>
-  <div class="acoes"><button id="offApagar">Apagar arquivos salvos</button><button id="offFechar">Fechar</button></div>
+  <details><summary>Quero baixar tudo</summary>
+    <p class="dica">Baixa todos os documentos (ocupa bem mais espaço; use Wi-Fi).</p>
+    <button id="offBaixar" class="prim">⬇ Baixar todos agora</button>
+    <label class="chk"><input type="checkbox" id="offAuto"> Baixar sozinho os documentos novos</label>
+  </details>
+  <div class="acoes"><button id="offApagar">Apagar todos os salvos</button><button id="offFechar">Fechar</button></div>
 </dialog>
 <div id="toast" hidden></div>
 <script src="offline.js"></script>

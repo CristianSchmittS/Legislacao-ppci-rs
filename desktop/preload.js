@@ -4,5 +4,6 @@ contextBridge.exposeInMainWorld("appPC", {
   baixar: (url, nome) => ipcRenderer.invoke("baixar", url, nome),
   abrirLocal: nome => ipcRenderer.invoke("abrirLocal", nome),
   listar: () => ipcRenderer.invoke("listar"),
+  apagar: nome => ipcRenderer.invoke("apagar", nome),
   apagarTudo: () => ipcRenderer.invoke("apagarTudo")
 });

@@ -1,5 +1,5 @@
 // Guarda o app para abrir mesmo sem internet; a lista é sempre buscada nova quando há conexão.
-const CACHE = "ppci-rs-v3";
+const CACHE = "ppci-rs-v4";
 const ARQS = ["./", "index.html", "style.css", "app.js", "offline.js", "logo.png", "icon-192.png", "manifest.webmanifest", "legislacao.json"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQS)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));

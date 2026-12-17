@@ -74,11 +74,22 @@ function render() {
           ${novo ? `<span class="novo">NOVO</span>` : ""}
           ${Offline.tem(d.arquivo) ? `<span class="off">✓ offline</span>` : `<span>PDF ↗</span>`}</div>
       </a>
-      <button class="estrela ${favs.has(d.url) ? "on" : ""}" title="Favorito">★</button>`;
-    li.querySelector(".estrela").onclick = e => {
-      favs.has(d.url) ? favs.delete(d.url) : favs.add(d.url);
+      <div class="lado">
+        <button class="estrela ${favs.has(d.url) ? "on" : ""}" title="Favorito">★</button>
+        ${Offline.modo ? `<button class="salvar ${Offline.tem(d.arquivo) ? "on" : ""}" title="${Offline.tem(d.arquivo) ? "Salvo no aparelho (toque para remover)" : "Salvar para usar sem internet"}">${Offline.tem(d.arquivo) ? "✓" : "⬇"}</button>` : ""}
+      </div>`;
+    li.querySelector(".estrela").onclick = async e => {
+      const ligou = !favs.has(d.url);
+      ligou ? favs.add(d.url) : favs.delete(d.url);
       salvarFavs(); e.target.classList.toggle("on");
+      if (ligou && autoFavs() && !Offline.tem(d.arquivo)) await salvarDoc(d);
       if ($("#favs").checked) render();
+    };
+    const bs = li.querySelector(".salvar");
+    if (bs) bs.onclick = async () => {
+      if (Offline.tem(d.arquivo)) { await Offline.remover(d); aviso("Removido do aparelho."); }
+      else await salvarDoc(d);
+      render(); atualizarPainel();
     };
     ul.appendChild(li);
   }
@@ -148,12 +159,20 @@ document.addEventListener("click", async e => {
 });
 
 // ---------- painel offline ----------
+const autoFavs = () => localStorage.getItem("autoFavs") !== "0";   // padrão: favoritos ficam offline
+async function salvarDoc(d) {
+  if (!navigator.onLine) { aviso("Sem internet para baixar agora."); return; }
+  aviso("Salvando no aparelho…");
+  aviso(await Offline.baixarUm(d) ? "Salvo! Abre mesmo sem internet." : "Não consegui baixar, tente de novo.");
+  render(); atualizarPainel();
+}
+const mb = b => b > 1e6 ? (b / 1e6).toFixed(1).replace(".", ",") + " MB" : Math.max(1, Math.round(b / 1e3)) + " KB";
 let baixando = false;
 function atualizarPainel(msg) {
   const tot = docs.length, ok = docs.filter(d => Offline.tem(d.arquivo)).length;
-  $("#offStatus").textContent = msg || `${ok} de ${tot} documentos salvos no aparelho`;
+  $("#offStatus").textContent = msg || `${ok} de ${tot} documentos salvos · ocupando ${mb(Offline.usado())}`;
   $("#offBarra").style.width = tot ? `${Math.round(ok / tot * 100)}%` : "0";
-  $("#btnOffline").textContent = ok >= tot && tot ? "✓ Offline" : `⬇ Offline (${ok}/${tot})`;
+  $("#btnOffline").textContent = ok ? `⬇ Offline (${ok})` : "⬇ Offline";
 }
 async function baixarTodos(silencioso) {
   if (baixando || !navigator.onLine || !Offline.modo) return;
@@ -181,11 +200,19 @@ function painelOffline() {
   $("#offFechar").onclick = () => $("#painel").close();
   $("#offBaixar").onclick = () => baixarTodos(false);
   $("#offApagar").onclick = async () => { if (confirm("Apagar os PDFs salvos no aparelho?")) { await Offline.apagar(); atualizarPainel(); render(); } };
+  const af = $("#offFavs");
+  af.checked = autoFavs();
+  af.onchange = async () => {
+    try { localStorage.setItem("autoFavs", af.checked ? "1" : "0"); } catch (e) {}
+    if (af.checked) for (const d of docs.filter(d => favs.has(d.url) && !Offline.tem(d.arquivo))) await Offline.baixarUm(d);
+    atualizarPainel(); render();
+  };
   const auto = $("#offAuto");
   auto.checked = localStorage.getItem("autoOffline") === "1";
   auto.onchange = () => { try { localStorage.setItem("autoOffline", auto.checked ? "1" : "0"); } catch (e) {} if (auto.checked) baixarTodos(true); };
   atualizarPainel();
   if (auto.checked && navigator.onLine) baixarTodos(true);
+  else if (autoFavs() && navigator.onLine) (async () => { for (const d of docs.filter(d => favs.has(d.url) && !Offline.tem(d.arquivo))) await Offline.baixarUm(d); atualizarPainel(); })();
 }
 addEventListener("online", () => { if (localStorage.getItem("autoOffline") === "1") baixarTodos(true); });
 

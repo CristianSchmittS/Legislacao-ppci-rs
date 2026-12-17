@@ -10,7 +10,9 @@ const Offline = (() => {
   const PC = window.appPC;
   let salvos = new Set();
   try { salvos = new Set(JSON.parse(localStorage.getItem("offline") || "[]")); } catch (e) {}
-  const guardar = () => { try { localStorage.setItem("offline", JSON.stringify([...salvos])); } catch (e) {} };
+  let tam = {};
+  try { tam = JSON.parse(localStorage.getItem("offlineTam") || "{}"); } catch (e) {}
+  const guardar = () => { try { localStorage.setItem("offline", JSON.stringify([...salvos])); localStorage.setItem("offlineTam", JSON.stringify(tam)); } catch (e) {} };
 
   const modo = FS ? "android" : PC && PC.baixar ? "pc" : ("caches" in window ? "web" : null);
 
@@ -20,13 +22,14 @@ const Offline = (() => {
       try {
         if (modo === "android") {
           await FS.downloadFile({ url, path: `pdfs/${d.arquivo}`, directory: "DATA", recursive: true });
+          try { tam[d.arquivo] = (await FS.stat({ path: `pdfs/${d.arquivo}`, directory: "DATA" })).size; } catch (e) {}
         } else if (modo === "pc") {
-          await PC.baixar(url, d.arquivo);
+          tam[d.arquivo] = await PC.baixar(url, d.arquivo);
         } else {
           const r = await fetch(url, { mode: "cors" });
           if (!r.ok) throw new Error(r.status);
-          const c = await caches.open("pdfs");
-          await c.put("/pdf/" + d.arquivo, new Response(await r.blob(), { headers: { "Content-Type": "application/pdf" } }));
+          const c = await caches.open("pdfs"); const blob = await r.blob(); tam[d.arquivo] = blob.size;
+          await c.put("/pdf/" + d.arquivo, new Response(blob, { headers: { "Content-Type": "application/pdf" } }));
         }
         salvos.add(d.arquivo); guardar();
         return true;
@@ -71,14 +74,24 @@ const Offline = (() => {
     } catch (e) {}
   }
 
+  async function remover(d) {
+    try {
+      if (modo === "android") await FS.deleteFile({ path: `pdfs/${d.arquivo}`, directory: "DATA" });
+      else if (modo === "pc") await PC.apagar(d.arquivo);
+      else await (await caches.open("pdfs")).delete("/pdf/" + d.arquivo);
+    } catch (e) {}
+    salvos.delete(d.arquivo); delete tam[d.arquivo]; guardar();
+  }
+
   async function apagar() {
     try {
       if (modo === "android") await FS.rmdir({ path: "pdfs", directory: "DATA", recursive: true });
       else if (modo === "pc") await PC.apagarTudo();
       else await caches.delete("pdfs");
     } catch (e) {}
-    salvos = new Set(); guardar();
+    salvos = new Set(); tam = {}; guardar();
   }
 
-  return { modo, tem: n => salvos.has(n), qtd: () => salvos.size, baixarUm, abrir, conferir, apagar };
+  const usado = () => [...salvos].reduce((t, n) => t + (tam[n] || 0), 0);
+  return { modo, tem: n => salvos.has(n), qtd: () => salvos.size, usado, baixarUm, abrir, conferir, apagar, remover };
 })();
