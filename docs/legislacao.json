@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-20",
+ "atualizado_em": "2026-12-21",
  "fonte": "https://www.bombeiros.rs.gov.br",
- "total": 167,
+ "total": 168,
  "documentos": [
   {
    "titulo": "Lei Federal nº 13.425, de 30 de março de 2017",
@@ -139,21 +139,21 @@
    "encontrado_em": "2026-12-17"
   },
   {
+   "titulo": "Resolução Técnica CBMRS nº 05, Parte 07/2025 - Versão corrigida em 18/12/2026",
+   "tipo": "Resoluções Técnicas",
+   "numero": 5,
+   "publicado": "2026-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202612/21144945-rtcbmrs-n-05-parte-07-2025-versao-corrigida-18-12-2026.pdf",
+   "arquivo": "21144945-rtcbmrs-n-05-parte-07-2025-versao-corrigida-18-12-2026.pdf",
+   "encontrado_em": "2026-12-21"
+  },
+  {
    "titulo": "Resolução Técnica CBMRS nº 05, Parte 02/2023",
    "tipo": "Resoluções Técnicas",
    "numero": 5,
    "publicado": "2025-09",
    "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202509/08175150-resolucao-tecnica-cbmrs-n-05-parte-02-2023.pdf",
    "arquivo": "08175150-resolucao-tecnica-cbmrs-n-05-parte-02-2023.pdf",
-   "encontrado_em": "2026-12-17"
-  },
-  {
-   "titulo": "Resolução Técnica CBMRS nº 05, Parte 07/2025 - Versão Corrigida",
-   "tipo": "Resoluções Técnicas",
-   "numero": 5,
-   "publicado": "2025-02",
-   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202502/19184504-resolucao-tecnica-cbmrs-n-05-parte-07-2025-versao-corrigida.pdf",
-   "arquivo": "19184504-resolucao-tecnica-cbmrs-n-05-parte-07-2025-versao-corrigida.pdf",
    "encontrado_em": "2026-12-17"
   },
   {
@@ -362,6 +362,15 @@
    "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202511/05172157-portaria-cbmrs-n-068-2025-procedimentos-complementares-a-rtcbmrs-n-05-parte-06.pdf",
    "arquivo": "05172157-portaria-cbmrs-n-068-2025-procedimentos-complementares-a-rtcbmrs-n-05-parte-06.pdf",
    "encontrado_em": "2026-12-17"
+  },
+  {
+   "titulo": "Nota de retificação 01 – RTCBMRS nº 05 parte 07 2025 errata 01",
+   "tipo": "Resoluções Técnicas",
+   "numero": 999,
+   "publicado": "2026-12",
+   "url": "https://www.bombeiros.rs.gov.br/upload/arquivos/202612/21144841-rtcbmrs-n-05-parte-07-2025-errata-01.pdf",
+   "arquivo": "21144841-rtcbmrs-n-05-parte-07-2025-errata-01.pdf",
+   "encontrado_em": "2026-12-21"
   },
   {
    "titulo": "Nota de retificação 02 – RTCBMRS nº 17 parte 01 2025 errata 02",
